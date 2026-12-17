@@ -1,0 +1,19 @@
+# ecommerce-avatar-pipeline-rust
+
+> Async Rust example for uploading, cropping, optimizing, and attaching ecommerce avatars.
+
+## What this repository proves
+
+User outcome: A compact typed Rust client and business decision for an avatar migration.
+Use case: ecommerce avatar pipeline
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `image.smart_crop`
+
+Infrai capabilities used: image.upload, image.smart_crop, image.resize, auth.user.update
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
